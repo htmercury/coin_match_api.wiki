@@ -39,10 +39,9 @@ Please understand, our rules on conduct and behavior apply in all settings, virt
 ### Enforcement
 
 To report inappropriate conduct, please contact one of the group admins listed below.
-
-  admin1@mail.com
+<br>  admin1@mail.com
 <br>  admin2@mail.com
-  admin3@mail.com
+<br>  admin3@mail.com
 
 As part of our responsibilities, we promise to be impartial in reviewing all cases. Please understand your information will remain private regarding your complaint. Also please understand we reserve the right to change our policies in a way we deem fair so that we might better meet the needs of any new or unique cases.
 
