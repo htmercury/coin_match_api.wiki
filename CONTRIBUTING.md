@@ -40,7 +40,7 @@ Please understand, our rules on conduct and behavior apply in all settings, virt
 
 To report inappropriate conduct, please contact one of the group admins listed below.
 
-<br>  admin1@mail.com
+  admin1@mail.com
 <br>  admin2@mail.com
 <br>  admin3@mail.com
 
