@@ -1,6 +1,7 @@
 Please send an email of the change(s) you wish to make before implementing anything.
 Below is our code of conduct regarding changes and contributions, please follow it accordingly...
 
+
 ## PULL REQUEST PROCESS
 
 1. Before building, ensure any and all dependencies have been properly removed.
