@@ -2,7 +2,7 @@ Please send an email of the change(s) you wish to make before implementing anyth
 Below is our code of conduct regarding changes and contributions, please follow it accordingly...
 
 
-## PULL REQUEST PROCESS
+### PULL REQUEST PROCESS
 
 1. Before building, ensure any and all dependencies have been properly removed.
 2. Edit the "readme" file accordingly to reflect the change(s) you implemented.
@@ -37,7 +37,7 @@ As project admins, it is our duty to ensure the aforementioned standards are ful
 Please understand, our rules on conduct and behavior apply in all settings, virtual and otherwise. That is to say in the same way virtual conduct is handled, both verbal and physical conduct will be as well. We ask that all group participants be respectful during presentations, collaborations, discussions, meetings, etc. This ensures a professional work environment will be maintained, which will allow our contributors and their ideas to flourish.
 
 
-### Enforcement
+### ENFORCEMENT
 
 To report inappropriate conduct, please contact one of the group admins listed below.
 
