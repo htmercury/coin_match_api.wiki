@@ -1,5 +1,3 @@
-# CONTRIBUTING
-
 Please send an email of the change(s) you wish to make before implementing anything.
 Below is our code of conduct regarding changes and contributions, please follow it accordingly...
 
@@ -9,7 +7,9 @@ Below is our code of conduct regarding changes and contributions, please follow 
 2. Edit the "readme" file accordingly to reflect the change(s) you implemented.
 3. Be sure to also increment the version number, as the new file is (ideally) an improvement on the previous version.
 
+
 ## CODE OF CONDUCT
+
 
 ### BEHAVIOR
 
@@ -41,7 +41,7 @@ Please understand, our rules on conduct and behavior apply in all settings, virt
 To report inappropriate conduct, please contact one of the group admins listed below.
 
   admin1@mail.com
-  admin2@mail.com
+<br>  admin2@mail.com
   admin3@mail.com
 
 As part of our responsibilities, we promise to be impartial in reviewing all cases. Please understand your information will remain private regarding your complaint. Also please understand we reserve the right to change our policies in a way we deem fair so that we might better meet the needs of any new or unique cases.
@@ -51,6 +51,5 @@ As part of our responsibilities, we promise to be impartial in reviewing all cas
 
 This Code of Conduct is adapted from the [Contributor Covenant][homepage], version 1.4,
 available at [http://contributor-covenant.org/version/1/4][version]
-
 [homepage]: http://contributor-covenant.org
 [version]: http://contributor-covenant.org/version/1/4/
